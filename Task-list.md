@@ -7,7 +7,7 @@
 
 ## WP2
 
-- [ ] Write basic reader for NIX files that creates a Neo data structure.
+- [x] Write basic reader for NIX files that creates a Neo data structure.
     - The initial reader should assume that the NIX file was written by the IO and each object's `type` defines its original Neo type.
-- [ ] Write tests for the reader.
-- [ ] Generalise the reader so that it makes no assumptions for the origin of the NIX objects and their values.
+- [x] Write tests for the reader.
+- [ ] Generalise the reader so that it makes no assumptions for the origin of the NIX objects and their values [see issue #34].
