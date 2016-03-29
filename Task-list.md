@@ -14,8 +14,8 @@
 - [x] Write tests for lazy loading and lazy/no cascading.
 
 ## WP3
-- [ ] Implement partial writing for the writer. The writer should only overwrite NIX entities when the corresponding Neo objects were changed.
-- [ ] Write tests for partial writing.
+- [x] Implement partial writing for the writer. The writer should only overwrite NIX entities when the corresponding Neo objects were changed.
+- [x] Write tests for partial writing.
 
 ## WP4
 - [ ] Implement the IO without using the NIXPy bindings.
