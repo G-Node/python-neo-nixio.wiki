@@ -18,11 +18,11 @@
 - [x] Write tests for partial writing.
 
 ## WP4
-- [ ] Implement the IO without using the NIXPy bindings.
+- [x] ~~Implement the IO without using the NIXPy bindings.~~ Uses pure Python NIXPy backend.
 
 ## General tasks
-- [ ] Pass common Neo IO tests which test for compliance.
-- [ ] Use BaseIO logger for errors and warnings.
+- [x] Pass common Neo IO tests which test for compliance.
+- [x] Use BaseIO logger for errors and warnings.
 - [ ] Documentation: usage, implementation internals, effect of lazy loading, lazy cascading, and no cascading.
 
 ## Future improvements
